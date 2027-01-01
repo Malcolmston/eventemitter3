@@ -3,7 +3,7 @@ package paritycase
 import (
 	"encoding/json"
 	"fmt"
-	lib "github.com/malcolmston/eventemitter3"
+	lib "goported.com/eventemitter3"
 )
 
 var _ = fmt.Errorf

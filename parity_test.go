@@ -2,7 +2,7 @@ package eventemitter3_test
 
 import (
 	"encoding/json"
-	"github.com/malcolmston/eventemitter3/internal/paritycase"
+	"goported.com/eventemitter3/internal/paritycase"
 	"os"
 	"reflect"
 	"testing"

@@ -5,7 +5,7 @@ Scoped, independent Go port of [`eventemitter3@5.0.4`](https://www.npmjs.com/pac
 ## Install
 
 ```sh
-go get github.com/malcolmston/eventemitter3@v0.1.0
+go get goported.com/eventemitter3@v0.2.0
 ```
 
 ## Features
